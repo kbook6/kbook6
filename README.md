@@ -11,10 +11,10 @@ I'm Katherine Book, an energy transition enthusiast, aspiring energy analyst, an
 ✩ Currently learning: Python, AMPL and R  
 
 ## ⟡ Current Projects ⟡  
-✩ Bio-inspired Systems Laboratory - coming soon!        
-✩ AES Innovation Challenge - WIP!        
+✩ Bio-inspired Systems Laboratory - Ecological Network Analysis of CCUS Networks                   
   
 ## ⟡ Past Projects ⟡  
+✩ AES Innovation Challenge        
 ✩ MIT Climate & Energy Hackathon                 - Dashboard to monitor effects of climate on farmers' loans     
 ✩ ENGY644 Data Science for Process Systems       - Stochastic optimization of a microgrid's renewable procurement with @sdswoods     
 ✩ ENGY604 Energy Systems Engineering I           - Optimizing a theoretical grocery store's energy usage     
